@@ -1,0 +1,220 @@
+{
+  "id": "deck-133",
+  "deck_name": "B2_3000_M 17",
+  "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M17.mp3",
+  "group": "B2_3000_M",
+  "total_duration": 462.19,
+  "total_sentences": 30,
+  "sentences": [
+    {
+      "id": 1,
+      "english": "I tried to · recall my forgotten password.",
+      "russian": "Я пытался · вспомнить свой забытый пароль.",
+      "start": 0.0,
+      "end": 15.868
+    },
+    {
+      "id": 2,
+      "english": "The · anxious student waited for exam results.",
+      "russian": "· Тревожный студент ждал результатов экзамена.",
+      "start": 15.868,
+      "end": 31.956
+    },
+    {
+      "id": 3,
+      "english": "The teacher · assessed the students' projects.",
+      "russian": "Учитель · оценил проекты студентов.",
+      "start": 31.956,
+      "end": 47.457
+    },
+    {
+      "id": 4,
+      "english": "· Armed guards stood at the bank entrance.",
+      "russian": "· Вооружённые охранники стояли у входа в банк.",
+      "start": 47.457,
+      "end": 62.505
+    },
+    {
+      "id": 5,
+      "english": "He ate an · entire pizza by himself.",
+      "russian": "Он съел · целую пиццу один.",
+      "start": 62.505,
+      "end": 78.157
+    },
+    {
+      "id": 6,
+      "english": "They work to · preserve old historical buildings.",
+      "russian": "Они работают, чтобы · сохранить старые исторические здания.",
+      "start": 78.157,
+      "end": 94.315
+    },
+    {
+      "id": 7,
+      "english": "· Numerous stars filled the night sky.",
+      "russian": "· Многочисленные звёзды заполнили ночное небо.",
+      "start": 94.315,
+      "end": 109.55
+    },
+    {
+      "id": 8,
+      "english": "We found a · decent apartment to rent.",
+      "russian": "Мы нашли · приличную квартиру в аренду.",
+      "start": 109.55,
+      "end": 124.653
+    },
+    {
+      "id": 9,
+      "english": "He tried to · justify the high price.",
+      "russian": "Он пытался · оправдать высокую цену.",
+      "start": 124.653,
+      "end": 140.035
+    },
+    {
+      "id": 10,
+      "english": "It was a · crucial moment in the game.",
+      "russian": "Это был · решающий момент в игре.",
+      "start": 140.035,
+      "end": 154.842
+    },
+    {
+      "id": 11,
+      "english": "She · swept the kitchen floor after cooking.",
+      "russian": "Она · подмела кухонный пол после готовки.",
+      "start": 154.842,
+      "end": 170.272
+    },
+    {
+      "id": 12,
+      "english": "The child · stared at the colorful fish.",
+      "russian": "Ребёнок · пристально смотрел на ярких рыб.",
+      "start": 170.272,
+      "end": 185.41
+    },
+    {
+      "id": 13,
+      "english": "The boss · dismissed the lazy employee.",
+      "russian": "Начальник · уволил ленивого сотрудника.",
+      "start": 185.41,
+      "end": 200.564
+    },
+    {
+      "id": 14,
+      "english": "The bank · approved his loan application.",
+      "russian": "Банк · одобрил его заявку на кредит.",
+      "start": 200.564,
+      "end": 216.006
+    },
+    {
+      "id": 15,
+      "english": "The family · abandoned their flooded home.",
+      "russian": "Семья · покинула свой затопленный дом.",
+      "start": 216.006,
+      "end": 231.191
+    },
+    {
+      "id": 16,
+      "english": "She couldn't · recall the actor's name.",
+      "russian": "Она не могла · вспомнить имя актёра.",
+      "start": 231.191,
+      "end": 245.8
+    },
+    {
+      "id": 17,
+      "english": "· Anxious parents paced in the hospital hall.",
+      "russian": "· Тревожные родители ходили по коридору больницы.",
+      "start": 245.8,
+      "end": 261.436
+    },
+    {
+      "id": 18,
+      "english": "The doctor · assessed the patient's condition.",
+      "russian": "Врач · оценил состояние пациента.",
+      "start": 261.436,
+      "end": 276.709
+    },
+    {
+      "id": 19,
+      "english": "An · armed robber demanded money from the cashier.",
+      "russian": "· Вооружённый грабитель потребовал деньги у кассира.",
+      "start": 276.709,
+      "end": 292.629
+    },
+    {
+      "id": 20,
+      "english": "The · entire class passed the difficult test.",
+      "russian": "· Весь класс сдал трудный тест.",
+      "start": 292.629,
+      "end": 308.49
+    },
+    {
+      "id": 21,
+      "english": "Salt was used to · preserve meat.",
+      "russian": "Соль использовали, чтобы · сохранить мясо.",
+      "start": 308.49,
+      "end": 323.065
+    },
+    {
+      "id": 22,
+      "english": "The report had · numerous errors.",
+      "russian": "Отчёт содержал · многочисленные ошибки.",
+      "start": 323.065,
+      "end": 337.544
+    },
+    {
+      "id": 23,
+      "english": "He wore · decent clothes to the interview.",
+      "russian": "Он надел · приличную одежду на собеседование.",
+      "start": 337.544,
+      "end": 352.626
+    },
+    {
+      "id": 24,
+      "english": "She couldn't · justify spending so much money.",
+      "russian": "Она не могла · оправдать трату таких денег.",
+      "start": 352.626,
+      "end": 368.535
+    },
+    {
+      "id": 25,
+      "english": "Police needed · crucial evidence to solve the case.",
+      "russian": "Полиции нужны были · решающие улики, чтобы раскрыть дело.",
+      "start": 368.535,
+      "end": 384.935
+    },
+    {
+      "id": 26,
+      "english": "The janitor · swept leaves from the sidewalk.",
+      "russian": "Дворник · подмёл листья с тротуара.",
+      "start": 384.935,
+      "end": 400.557
+    },
+    {
+      "id": 27,
+      "english": "He · stared at the computer screen for hours.",
+      "russian": "Он · пристально смотрел на экран компьютера часами.",
+      "start": 400.557,
+      "end": 416.229
+    },
+    {
+      "id": 28,
+      "english": "The company · dismissed ten workers last month.",
+      "russian": "Компания · уволила десять рабочих в прошлом месяце.",
+      "start": 416.229,
+      "end": 432.388
+    },
+    {
+      "id": 29,
+      "english": "Her parents · approved of her choice.",
+      "russian": "Её родители · одобрили её выбор.",
+      "start": 432.388,
+      "end": 447.368
+    },
+    {
+      "id": 30,
+      "english": "The driver · abandoned the broken car.",
+      "russian": "Водитель · бросил сломанную машину.",
+      "start": 447.368,
+      "end": 462.192
+    }
+  ]
+}

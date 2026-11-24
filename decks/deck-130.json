@@ -1,0 +1,220 @@
+{
+  "id": "deck-130",
+  "deck_name": "B2_3000_M 14",
+  "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M14.mp3",
+  "group": "B2_3000_M",
+  "total_duration": 462.91,
+  "total_sentences": 30,
+  "sentences": [
+    {
+      "id": 1,
+      "english": "She had a · severe headache all day.",
+      "russian": "У неё была · сильная головная боль весь день.",
+      "start": 0.0,
+      "end": 15.282
+    },
+    {
+      "id": 2,
+      "english": "She · forgave her friend for forgetting her birthday.",
+      "russian": "Она · простила друга за то, что он забыл её день рождения.",
+      "start": 15.282,
+      "end": 31.591
+    },
+    {
+      "id": 3,
+      "english": "He kept his wallet in the · inner pocket.",
+      "russian": "Он держал бумажник во · внутреннем кармане.",
+      "start": 31.591,
+      "end": 46.53
+    },
+    {
+      "id": 4,
+      "english": "He made an · offensive comment about her appearance.",
+      "russian": "Он сделал · оскорбительное замечание о её внешности.",
+      "start": 46.53,
+      "end": 62.542
+    },
+    {
+      "id": 5,
+      "english": "Water from the river is · holy to them.",
+      "russian": "Вода из реки · священна для них.",
+      "start": 62.542,
+      "end": 77.643
+    },
+    {
+      "id": 6,
+      "english": "She · possesses a rare stamp collection from childhood.",
+      "russian": "Она · обладает редкой коллекцией марок с детства.",
+      "start": 77.643,
+      "end": 94.309
+    },
+    {
+      "id": 7,
+      "english": "She drank · pure water from the mountain spring.",
+      "russian": "Она пила · чистую воду из горного родника.",
+      "start": 94.309,
+      "end": 110.168
+    },
+    {
+      "id": 8,
+      "english": "He · denied cheating on the test.",
+      "russian": "Он · отрицал списывание на тесте.",
+      "start": 110.168,
+      "end": 124.752
+    },
+    {
+      "id": 9,
+      "english": "Her · initial shock faded quickly.",
+      "russian": "Её · первоначальный шок быстро прошёл.",
+      "start": 124.752,
+      "end": 139.353
+    },
+    {
+      "id": 10,
+      "english": "I · assume the train will be late again.",
+      "russian": "Я · предполагаю, что поезд снова опоздает.",
+      "start": 139.353,
+      "end": 154.315
+    },
+    {
+      "id": 11,
+      "english": "He took a · temporary job for the summer.",
+      "russian": "Он взял · временную работу на лето.",
+      "start": 154.315,
+      "end": 169.074
+    },
+    {
+      "id": 12,
+      "english": "He wore a · plain white shirt.",
+      "russian": "Он надел · простую белую рубашку.",
+      "start": 169.074,
+      "end": 183.452
+    },
+    {
+      "id": 13,
+      "english": "She is · capable of running five kilometers.",
+      "russian": "Она · способна пробежать пять километров.",
+      "start": 183.452,
+      "end": 199.169
+    },
+    {
+      "id": 14,
+      "english": "They live in a · rural area.",
+      "russian": "Они живут в · сельской местности.",
+      "start": 199.169,
+      "end": 213.19
+    },
+    {
+      "id": 15,
+      "english": "A problem · arises when I try to open the file.",
+      "russian": "· Возникает проблема, когда я пытаюсь открыть файл.",
+      "start": 213.19,
+      "end": 229.365
+    },
+    {
+      "id": 16,
+      "english": "The · severe storm damaged roofs in the neighborhood.",
+      "russian": "· Сильный шторм повредил крыши в районе.",
+      "start": 229.365,
+      "end": 245.432
+    },
+    {
+      "id": 17,
+      "english": "He · forgave the child for breaking the vase.",
+      "russian": "Он · простил ребёнка за разбитую вазу.",
+      "start": 245.432,
+      "end": 261.186
+    },
+    {
+      "id": 18,
+      "english": "She found · inner peace during morning meditation.",
+      "russian": "Она обрела · внутренний покой во время утренней медитации.",
+      "start": 261.186,
+      "end": 277.377
+    },
+    {
+      "id": 19,
+      "english": "His · offensive joke made everyone uncomfortable.",
+      "russian": "Его · оскорбительная шутка заставила всех почувствовать неловкость.",
+      "start": 277.377,
+      "end": 293.487
+    },
+    {
+      "id": 20,
+      "english": "Pilgrims visited the · holy place every year.",
+      "russian": "Паломники посещали · священное место каждый год.",
+      "start": 293.487,
+      "end": 309.412
+    },
+    {
+      "id": 21,
+      "english": "He · possesses the necessary skills for the job.",
+      "russian": "Он · обладает необходимыми навыками для работы.",
+      "start": 309.412,
+      "end": 325.237
+    },
+    {
+      "id": 22,
+      "english": "The child's face showed · pure joy.",
+      "russian": "Лицо ребёнка выражало · чистую радость.",
+      "start": 325.237,
+      "end": 340.326
+    },
+    {
+      "id": 23,
+      "english": "The guard · denied him entry without a ticket.",
+      "russian": "Охранник · отказал ему во входе без билета.",
+      "start": 340.326,
+      "end": 355.77
+    },
+    {
+      "id": 24,
+      "english": "·The initial cost was too high.",
+      "russian": "· Первоначальная стоимость была слишком высокой.",
+      "start": 355.77,
+      "end": 370.45
+    },
+    {
+      "id": 25,
+      "english": "We · assume the weather will be sunny tomorrow.",
+      "russian": "Мы · предполагаем, что завтра будет солнечно.",
+      "start": 370.45,
+      "end": 385.79
+    },
+    {
+      "id": 26,
+      "english": "The road had a · temporary closure for repairs.",
+      "russian": "Дорога была · временно закрыта на ремонт.",
+      "start": 385.79,
+      "end": 401.661
+    },
+    {
+      "id": 27,
+      "english": "The instructions were written in · plain language.",
+      "russian": "Инструкции были написаны · простым языком.",
+      "start": 401.661,
+      "end": 417.719
+    },
+    {
+      "id": 28,
+      "english": "He is a · capable manager.",
+      "russian": "Он · способный менеджер.",
+      "start": 417.719,
+      "end": 431.718
+    },
+    {
+      "id": 29,
+      "english": "The · rural road wound through green hills.",
+      "russian": "· Сельская дорога вилась через зелёные холмы.",
+      "start": 431.718,
+      "end": 447.41
+    },
+    {
+      "id": 30,
+      "english": "A conflict · arose between the two friends.",
+      "russian": "Между двумя друзьями · возник конфликт.",
+      "start": 447.41,
+      "end": 462.911
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "deck-132",
+  "deck_name": "B2_3000_M 16",
+  "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M16.mp3",
+  "group": "B2_3000_M",
+  "total_duration": 471.46,
+  "total_sentences": 30,
+  "sentences": [
+    {
+      "id": 1,
+      "english": "The journalist · exposed the poor conditions in the factory.",
+      "russian": "Журналист · раскрыл плохие условия на фабрике.",
+      "start": 0.0,
+      "end": 16.862
+    },
+    {
+      "id": 2,
+      "english": "The black coffee tasted very · bitter.",
+      "russian": "Чёрный кофе был очень · горьким на вкус.",
+      "start": 16.862,
+      "end": 31.903
+    },
+    {
+      "id": 3,
+      "english": "He made a · deliberate choice to walk instead of drive.",
+      "russian": "Он сделал · преднамеренный выбор идти пешком вместо машины.",
+      "start": 31.903,
+      "end": 48.494
+    },
+    {
+      "id": 4,
+      "english": "The manager · evaluated the performance of his employees.",
+      "russian": "Менеджер · оценил работу своих сотрудников.",
+      "start": 48.494,
+      "end": 65.288
+    },
+    {
+      "id": 5,
+      "english": "He ate a large meal to · satisfy his hunger.",
+      "russian": "Он съел большую порцию еды, чтобы · удовлетворить голод.",
+      "start": 65.288,
+      "end": 81.416
+    },
+    {
+      "id": 6,
+      "english": "He got · rid of old clothes from the closet.",
+      "russian": "Он · избавился от старой одежды из шкафа.",
+      "start": 81.416,
+      "end": 96.652
+    },
+    {
+      "id": 7,
+      "english": "There was a · significant increase in gasoline prices.",
+      "russian": "Произошло · значительное повышение цен на бензин.",
+      "start": 96.652,
+      "end": 113.541
+    },
+    {
+      "id": 8,
+      "english": "The country · declared independence in 1991.",
+      "russian": "Страна · объявила независимость в 1991 году.",
+      "start": 113.541,
+      "end": 130.705
+    },
+    {
+      "id": 9,
+      "english": "We set up a · folding table for the picnic.",
+      "russian": "Мы поставили · складной стол для пикника.",
+      "start": 130.705,
+      "end": 146.125
+    },
+    {
+      "id": 10,
+      "english": "A · blind man tapped his white cane.",
+      "russian": "· Слепой мужчина постукивал белой тростью.",
+      "start": 146.125,
+      "end": 161.372
+    },
+    {
+      "id": 11,
+      "english": "An · elderly woman fed the pigeons.",
+      "russian": "· Пожилая женщина кормила голубей.",
+      "start": 161.372,
+      "end": 176.188
+    },
+    {
+      "id": 12,
+      "english": "His joke might · offend some listeners.",
+      "russian": "Его шутка может · обидеть некоторых слушателей.",
+      "start": 176.188,
+      "end": 191.123
+    },
+    {
+      "id": 13,
+      "english": "The · wealthy businessman bought a yacht.",
+      "russian": "· Богатый бизнесмен купил яхту.",
+      "start": 191.123,
+      "end": 205.938
+    },
+    {
+      "id": 14,
+      "english": "The · sensitive child cried at harsh words.",
+      "russian": "· Чувствительный ребёнок заплакал от грубых слов.",
+      "start": 205.938,
+      "end": 222.09
+    },
+    {
+      "id": 15,
+      "english": "Spices · enhance the flavor of soup.",
+      "russian": "Специи · улучшают вкус супа.",
+      "start": 222.09,
+      "end": 237.472
+    },
+    {
+      "id": 16,
+      "english": "The report · exposed the truth about the scam.",
+      "russian": "Репортаж · раскрыл правду о мошенничестве.",
+      "start": 237.472,
+      "end": 253.192
+    },
+    {
+      "id": 17,
+      "english": "She ate a piece of · bitter dark chocolate.",
+      "russian": "Она съела кусочек · горького тёмного шоколада.",
+      "start": 253.192,
+      "end": 268.424
+    },
+    {
+      "id": 18,
+      "english": "Her · deliberate pause in the speech created suspense.",
+      "russian": "Её · преднамеренная пауза в речи создала напряжение.",
+      "start": 268.424,
+      "end": 285.174
+    },
+    {
+      "id": 19,
+      "english": "We · evaluated the condition of the used car before buying.",
+      "russian": "Мы · оценили состояние подержанной машины перед покупкой.",
+      "start": 285.174,
+      "end": 302.459
+    },
+    {
+      "id": 20,
+      "english": "She worked hard to · satisfy the demanding customer.",
+      "russian": "Она усердно работала, чтобы · удовлетворить требовательного клиента.",
+      "start": 302.459,
+      "end": 318.714
+    },
+    {
+      "id": 21,
+      "english": "She got · rid of her bad habit of smoking.",
+      "russian": "Она · избавилась от своей вредной привычки курить.",
+      "start": 318.714,
+      "end": 334.148
+    },
+    {
+      "id": 22,
+      "english": "She noticed a · significant improvement in her test scores.",
+      "russian": "Она заметила · значительное улучшение своих результатов теста.",
+      "start": 334.148,
+      "end": 351.358
+    },
+    {
+      "id": 23,
+      "english": "The judge · declared her the winner.",
+      "russian": "Судья · объявил её победительницей.",
+      "start": 351.358,
+      "end": 365.649
+    },
+    {
+      "id": 24,
+      "english": "He stored the · folding chair in the garage.",
+      "russian": "Он убрал · складной стул в гараж.",
+      "start": 365.649,
+      "end": 381.146
+    },
+    {
+      "id": 25,
+      "english": "A · blind student read a Braille book.",
+      "russian": "· Слепой студент читал книгу по Брайлю.",
+      "start": 381.146,
+      "end": 395.966
+    },
+    {
+      "id": 26,
+      "english": "An · elderly couple walked hand in hand.",
+      "russian": "· Пожилая пара шла рука в руку.",
+      "start": 395.966,
+      "end": 411.291
+    },
+    {
+      "id": 27,
+      "english": "Her comment · offended the whole team.",
+      "russian": "Её замечание · обидело всю команду.",
+      "start": 411.291,
+      "end": 425.918
+    },
+    {
+      "id": 28,
+      "english": "A · wealthy family lived in a mansion.",
+      "russian": "· Богатая семья жила в особняке.",
+      "start": 425.918,
+      "end": 440.922
+    },
+    {
+      "id": 29,
+      "english": "Her · sensitive skin reacted to the soap.",
+      "russian": "Её · чувствительная кожа отреагировала на мыло.",
+      "start": 440.922,
+      "end": 456.295
+    },
+    {
+      "id": 30,
+      "english": "The lighting · enhanced the room's atmosphere.",
+      "russian": "Освещение · улучшило атмосферу комнаты.",
+      "start": 456.295,
+      "end": 471.456
+    }
+  ]
+}

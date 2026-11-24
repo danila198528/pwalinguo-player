@@ -1,0 +1,220 @@
+{
+  "id": "deck-127",
+  "deck_name": "B2_3000_M 11",
+  "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M11.mp3",
+  "group": "B2_3000_M",
+  "total_duration": 457.97,
+  "total_sentences": 30,
+  "sentences": [
+    {
+      "id": 1,
+      "english": "We climbed a · steep hill.",
+      "russian": "Мы поднялись на · крутой холм.",
+      "start": 0.0,
+      "end": 13.986
+    },
+    {
+      "id": 2,
+      "english": "You · deserve a break after all that work.",
+      "russian": "Ты · заслуживаешь перерыва после всей этой работы.",
+      "start": 13.986,
+      "end": 29.084
+    },
+    {
+      "id": 3,
+      "english": "Glasses · enable me to read better.",
+      "russian": "Очки · позволяют мне лучше читать.",
+      "start": 29.084,
+      "end": 43.88
+    },
+    {
+      "id": 4,
+      "english": "The exam was very · tough.",
+      "russian": "Экзамен был очень · трудным.",
+      "start": 43.88,
+      "end": 58.261
+    },
+    {
+      "id": 5,
+      "english": "The plants showed · rapid growth in spring.",
+      "russian": "Растения показали · быстрый рост весной.",
+      "start": 58.261,
+      "end": 73.697
+    },
+    {
+      "id": 6,
+      "english": "She was · delighted to receive the gift.",
+      "russian": "Она была · восхищена, получив подарок.",
+      "start": 73.697,
+      "end": 88.699
+    },
+    {
+      "id": 7,
+      "english": "He offered · sincere apologies for being late.",
+      "russian": "Он принёс · искренние извинения за опоздание.",
+      "start": 88.699,
+      "end": 104.719
+    },
+    {
+      "id": 8,
+      "english": "He made a · desperate call for help.",
+      "russian": "Он сделал · отчаянный звонок с просьбой о помощи.",
+      "start": 104.719,
+      "end": 119.284
+    },
+    {
+      "id": 9,
+      "english": "It was · apparent that he was lying.",
+      "russian": "Было · очевидно, что он лжёт.",
+      "start": 119.284,
+      "end": 133.878
+    },
+    {
+      "id": 10,
+      "english": "She worked hard to · acquire new skills.",
+      "russian": "Она усердно работала, чтобы · приобрести новые навыки.",
+      "start": 133.878,
+      "end": 149.552
+    },
+    {
+      "id": 11,
+      "english": "Her fingers were · sticky from the honey.",
+      "russian": "Её пальцы были · липкими от мёда.",
+      "start": 149.552,
+      "end": 164.344
+    },
+    {
+      "id": 12,
+      "english": "The · impatient customer tapped his foot in line.",
+      "russian": "· Нетерпеливый покупатель стучал ногой в очереди.",
+      "start": 164.344,
+      "end": 180.138
+    },
+    {
+      "id": 13,
+      "english": "The city · imposed a new tax on plastic bags.",
+      "russian": "Город · ввёл новый налог на пластиковые пакеты.",
+      "start": 180.138,
+      "end": 196.807
+    },
+    {
+      "id": 14,
+      "english": "She · rubbed her hands to keep them warm.",
+      "russian": "Она · растёрла руки, чтобы согреть их.",
+      "start": 196.807,
+      "end": 212.046
+    },
+    {
+      "id": 15,
+      "english": "The neighbors · resolved their argument about parking.",
+      "russian": "Соседи · урегулировали свой спор о парковке.",
+      "start": 212.046,
+      "end": 228.021
+    },
+    {
+      "id": 16,
+      "english": "The car drove down a · steep road.",
+      "russian": "Машина ехала по · крутой дороге.",
+      "start": 228.021,
+      "end": 242.968
+    },
+    {
+      "id": 17,
+      "english": "She · deserves a promotion for her hard work.",
+      "russian": "Она · заслуживает повышения за свою усердную работу.",
+      "start": 242.968,
+      "end": 258.585
+    },
+    {
+      "id": 18,
+      "english": "The key · enabled us to enter.",
+      "russian": "Ключ · позволил нам войти.",
+      "start": 258.585,
+      "end": 272.648
+    },
+    {
+      "id": 19,
+      "english": "He had a · tough conversation with his boss.",
+      "russian": "У него был · трудный разговор с начальником.",
+      "start": 272.648,
+      "end": 288.4
+    },
+    {
+      "id": 20,
+      "english": "Technology is changing at a · rapid pace.",
+      "russian": "Технологии меняются · быстрыми темпами.",
+      "start": 288.4,
+      "end": 304.52
+    },
+    {
+      "id": 21,
+      "english": "He was · delighted with the test results.",
+      "russian": "Он был · восхищён результатами теста.",
+      "start": 304.52,
+      "end": 319.557
+    },
+    {
+      "id": 22,
+      "english": "She gave · sincere thanks for the help.",
+      "russian": "Она выразила · искреннюю благодарность за помощь.",
+      "start": 319.557,
+      "end": 334.401
+    },
+    {
+      "id": 23,
+      "english": "She was · desperate to find a job.",
+      "russian": "Она · отчаянно хотела найти работу.",
+      "start": 334.401,
+      "end": 348.94
+    },
+    {
+      "id": 24,
+      "english": "It soon became · apparent that we were lost.",
+      "russian": "Вскоре стало · очевидно, что мы заблудились.",
+      "start": 348.94,
+      "end": 364.555
+    },
+    {
+      "id": 25,
+      "english": "He saved money to · acquire a new laptop.",
+      "russian": "Он копил деньги, чтобы · приобрести новый ноутбук.",
+      "start": 364.555,
+      "end": 380.509
+    },
+    {
+      "id": 26,
+      "english": "The floor was · sticky after the spilled juice.",
+      "russian": "Пол был · липким после разлитого сока.",
+      "start": 380.509,
+      "end": 396.086
+    },
+    {
+      "id": 27,
+      "english": "The · impatient driver honked at the slow truck.",
+      "russian": "· Нетерпеливый водитель сигналил медленному грузовику.",
+      "start": 396.086,
+      "end": 411.769
+    },
+    {
+      "id": 28,
+      "english": "The judge · imposed a heavy fine for speeding.",
+      "russian": "Судья · наложил крупный штраф за превышение скорости.",
+      "start": 411.769,
+      "end": 427.451
+    },
+    {
+      "id": 29,
+      "english": "He · rubbed the stain on his shirt.",
+      "russian": "Он · потёр пятно на своей рубашке.",
+      "start": 427.451,
+      "end": 442.041
+    },
+    {
+      "id": 30,
+      "english": "IT support · resolved the network issue quickly.",
+      "russian": "Служба поддержки · решила проблему с сетью быстро.",
+      "start": 442.041,
+      "end": 457.968
+    }
+  ]
+}

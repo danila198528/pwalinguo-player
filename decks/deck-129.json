@@ -1,0 +1,220 @@
+{
+  "id": "deck-129",
+  "deck_name": "B2_3000_M 13",
+  "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M13.mp3",
+  "group": "B2_3000_M",
+  "total_duration": 464.64,
+  "total_sentences": 30,
+  "sentences": [
+    {
+      "id": 1,
+      "english": "She · retained her calm during the crisis.",
+      "russian": "Она · сохраняла спокойствие во время кризиса.",
+      "start": 0.0,
+      "end": 15.817
+    },
+    {
+      "id": 2,
+      "english": "We waded in · shallow water.",
+      "russian": "Мы бродили по · мелкой воде.",
+      "start": 15.817,
+      "end": 30.18
+    },
+    {
+      "id": 3,
+      "english": "The · wise old man gave advice to youth.",
+      "russian": "· Мудрый старик дал совет молодёжи.",
+      "start": 30.18,
+      "end": 45.767
+    },
+    {
+      "id": 4,
+      "english": "The teacher · emphasized the importance of homework.",
+      "russian": "Учитель · подчеркнул важность домашней работы.",
+      "start": 45.767,
+      "end": 62.051
+    },
+    {
+      "id": 5,
+      "english": "The · dishonest salesman sold a broken car.",
+      "russian": "· Нечестный продавец продал сломанную машину.",
+      "start": 62.051,
+      "end": 77.768
+    },
+    {
+      "id": 6,
+      "english": "The bike was sold at a · reasonable price.",
+      "russian": "Велосипед был продан по · разумной цене.",
+      "start": 77.768,
+      "end": 93.307
+    },
+    {
+      "id": 7,
+      "english": "The hotel's · overall look was clean and bright.",
+      "russian": "· В целом отель выглядел чистым и светлым.",
+      "start": 93.307,
+      "end": 109.366
+    },
+    {
+      "id": 8,
+      "english": "The noise level in the library was · acceptable.",
+      "russian": "Уровень шума в библиотеке был · приемлемым.",
+      "start": 109.366,
+      "end": 125.229
+    },
+    {
+      "id": 9,
+      "english": "The · mounting debt worried the young family.",
+      "russian": "· Растущий долг беспокоил молодую семью.",
+      "start": 125.229,
+      "end": 140.203
+    },
+    {
+      "id": 10,
+      "english": "He plugged in the · external hard drive.",
+      "russian": "Он подключил · внешний жёсткий диск.",
+      "start": 140.203,
+      "end": 155.61
+    },
+    {
+      "id": 11,
+      "english": "She · extended her visa before it expired.",
+      "russian": "Она · продлила визу до её истечения.",
+      "start": 155.61,
+      "end": 171.57
+    },
+    {
+      "id": 12,
+      "english": "She took · accurate measurements of the ingredients.",
+      "russian": "Она сделала · точные измерения ингредиентов.",
+      "start": 171.57,
+      "end": 187.305
+    },
+    {
+      "id": 13,
+      "english": "He · proposed a new route for the hike.",
+      "russian": "Он · предложил новый маршрут для похода.",
+      "start": 187.305,
+      "end": 202.272
+    },
+    {
+      "id": 14,
+      "english": "He · insisted on paying the dinner bill.",
+      "russian": "Он · настоял на том, чтобы оплатить счёт за ужин.",
+      "start": 202.272,
+      "end": 217.292
+    },
+    {
+      "id": 15,
+      "english": "The · curved road led to the village.",
+      "russian": "· Изогнутая дорога вела к деревне.",
+      "start": 217.292,
+      "end": 231.751
+    },
+    {
+      "id": 16,
+      "english": "The house · retains heat during winter months.",
+      "russian": "Дом · сохраняет тепло в зимние месяцы.",
+      "start": 231.751,
+      "end": 247.64
+    },
+    {
+      "id": 17,
+      "english": "He took a · shallow breath after running.",
+      "russian": "Он сделал · неглубокий вдох после бега.",
+      "start": 247.64,
+      "end": 262.636
+    },
+    {
+      "id": 18,
+      "english": "It is · wise to save money for emergencies.",
+      "russian": "· Мудро копить деньги на чрезвычайные ситуации.",
+      "start": 262.636,
+      "end": 278.442
+    },
+    {
+      "id": 19,
+      "english": "She · emphasized the need for teamwork.",
+      "russian": "Она · подчеркнула необходимость командной работы.",
+      "start": 278.442,
+      "end": 293.583
+    },
+    {
+      "id": 20,
+      "english": "She was · dishonest about her age online.",
+      "russian": "Она была · нечестной насчёт своего возраста в интернете.",
+      "start": 293.583,
+      "end": 308.993
+    },
+    {
+      "id": 21,
+      "english": "He wanted a · reasonable explanation.",
+      "russian": "Он хотел · разумное объяснение.",
+      "start": 308.993,
+      "end": 324.009
+    },
+    {
+      "id": 22,
+      "english": "Her · overall health improved after the treatment.",
+      "russian": "Её · общее здоровье улучшилось после лечения.",
+      "start": 324.009,
+      "end": 340.206
+    },
+    {
+      "id": 23,
+      "english": "The hotel room was small but · acceptable.",
+      "russian": "Гостиничный номер был маленьким, но · приемлемым.",
+      "start": 340.206,
+      "end": 355.831
+    },
+    {
+      "id": 24,
+      "english": "· Mounting excitement filled the children before the trip.",
+      "russian": "· Нарастающее волнение охватило детей перед поездкой.",
+      "start": 355.831,
+      "end": 372.323
+    },
+    {
+      "id": 25,
+      "english": "The · external walls of the house needed repair.",
+      "russian": "· Внешние стены дома нуждались в ремонте.",
+      "start": 372.323,
+      "end": 388.198
+    },
+    {
+      "id": 26,
+      "english": "The shop · extended its opening hours.",
+      "russian": "Магазин · продлил часы работы.",
+      "start": 388.198,
+      "end": 403.293
+    },
+    {
+      "id": 27,
+      "english": "The clock on the wall was perfectly · accurate.",
+      "russian": "Часы на стене были идеально · точными.",
+      "start": 403.293,
+      "end": 418.866
+    },
+    {
+      "id": 28,
+      "english": "She · proposed a toast at the wedding dinner.",
+      "russian": "Она · предложила тост на свадебном ужине.",
+      "start": 418.866,
+      "end": 433.912
+    },
+    {
+      "id": 29,
+      "english": "The doctor · insisted on complete rest.",
+      "russian": "Врач · настоял на полном покое.",
+      "start": 433.912,
+      "end": 449.324
+    },
+    {
+      "id": 30,
+      "english": "The old teapot had a · curved metal handle.",
+      "russian": "У старого чайника была · изогнутая металлическая ручка.",
+      "start": 449.324,
+      "end": 464.639
+    }
+  ]
+}

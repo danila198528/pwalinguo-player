@@ -277,5 +277,77 @@
     "total_duration": 433.27,
     "total_sentences": 29,
     "deck_url": "./decks/deck-125.json"
+  },
+{
+    "id": "deck-126",
+    "deck_name": "B2_3000_M 10",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M10.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 450.29,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-126.json"
+  },
+  {
+    "id": "deck-127",
+    "deck_name": "B2_3000_M 11",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M11.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 457.97,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-127.json"
+  },
+  {
+    "id": "deck-128",
+    "deck_name": "B2_3000_M 12",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M12.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 468.58,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-128.json"
+  },
+  {
+    "id": "deck-129",
+    "deck_name": "B2_3000_M 13",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M13.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 464.64,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-129.json"
+  },
+  {
+    "id": "deck-131",
+    "deck_name": "B2_3000_M 15",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M15.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 473.14,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-131.json"
+  },
+  {
+    "id": "deck-132",
+    "deck_name": "B2_3000_M 16",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M16.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 471.46,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-132.json"
+  },
+  {
+    "id": "deck-133",
+    "deck_name": "B2_3000_M 17",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M17.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 462.19,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-133.json"
+  },
+ {
+    "id": "deck-130",
+    "deck_name": "B2_3000_M 14",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M14.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 462.91,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-130.json"
   }
 ]

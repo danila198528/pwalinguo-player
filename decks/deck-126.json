@@ -1,0 +1,220 @@
+{
+  "id": "deck-126",
+  "deck_name": "B2_3000_M 10",
+  "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M10.mp3",
+  "group": "B2_3000_M",
+  "total_duration": 450.29,
+  "total_sentences": 30,
+  "sentences": [
+    {
+      "id": 1,
+      "english": "A yellow leaf · floated down the river.",
+      "russian": "Жёлтый лист · плыл по реке.",
+      "start": 0.0,
+      "end": 15.186
+    },
+    {
+      "id": 2,
+      "english": "She · slipped on the wet kitchen floor.",
+      "russian": "Она · поскользнулась на мокром полу кухни.",
+      "start": 15.186,
+      "end": 30.056
+    },
+    {
+      "id": 3,
+      "english": "His desk is always · neat and clean.",
+      "russian": "Его стол всегда · опрятный и чистый.",
+      "start": 30.056,
+      "end": 45.175
+    },
+    {
+      "id": 4,
+      "english": "Workers are · constructing a new bridge.",
+      "russian": "Рабочие · строят новый мост.",
+      "start": 45.175,
+      "end": 60.376
+    },
+    {
+      "id": 5,
+      "english": "She was still · conscious after the crash.",
+      "russian": "Она всё ещё была в · сознании после аварии.",
+      "start": 60.376,
+      "end": 75.635
+    },
+    {
+      "id": 6,
+      "english": "He was · dragging a heavy suitcase.",
+      "russian": "Он · тащил тяжёлый чемодан.",
+      "start": 75.635,
+      "end": 90.614
+    },
+    {
+      "id": 7,
+      "english": "I met my · former boss at the cafe.",
+      "russian": "Я встретил · бывшего начальника в кафе.",
+      "start": 90.614,
+      "end": 105.53
+    },
+    {
+      "id": 8,
+      "english": "We go to the · annual family picnic.",
+      "russian": "Мы ходим на · ежегодный семейный пикник.",
+      "start": 105.53,
+      "end": 120.721
+    },
+    {
+      "id": 9,
+      "english": "The sun · emerged from behind the clouds.",
+      "russian": "Солнце · появилось из-за облаков.",
+      "start": 120.721,
+      "end": 136.101
+    },
+    {
+      "id": 10,
+      "english": "She is still · recovering from the flu.",
+      "russian": "Она всё ещё · выздоравливает после гриппа.",
+      "start": 136.101,
+      "end": 151.102
+    },
+    {
+      "id": 11,
+      "english": "She is · willing to help her friend move.",
+      "russian": "Она · готова помочь другу с переездом.",
+      "start": 151.102,
+      "end": 166.34
+    },
+    {
+      "id": 12,
+      "english": "Hold the camera · steady to get a clear photo.",
+      "russian": "Держи камеру · устойчиво, чтобы получить чёткое фото.",
+      "start": 166.34,
+      "end": 182.138
+    },
+    {
+      "id": 13,
+      "english": "He had to · swear to tell the truth.",
+      "russian": "Ему пришлось · поклясться говорить правду.",
+      "start": 182.138,
+      "end": 196.747
+    },
+    {
+      "id": 14,
+      "english": "The ice cream · melted in the hot sun.",
+      "russian": "Мороженое · растаяло на жарком солнце.",
+      "start": 196.747,
+      "end": 211.781
+    },
+    {
+      "id": 15,
+      "english": "He · begged her to stay.",
+      "russian": "Он · умолял её остаться.",
+      "start": 211.781,
+      "end": 225.38
+    },
+    {
+      "id": 16,
+      "english": "The paper boat · floated on the puddle.",
+      "russian": "Бумажный кораблик · плавал по луже.",
+      "start": 225.38,
+      "end": 240.056
+    },
+    {
+      "id": 17,
+      "english": "His foot · slipped on the icy path.",
+      "russian": "Его нога · поскользнулась на ледяной дорожке.",
+      "start": 240.056,
+      "end": 255.093
+    },
+    {
+      "id": 18,
+      "english": "She wrote in · neat handwriting.",
+      "russian": "Она писала · аккуратным почерком.",
+      "start": 255.093,
+      "end": 269.565
+    },
+    {
+      "id": 19,
+      "english": "They plan to · construct a new school.",
+      "russian": "Они планируют · построить новую школу.",
+      "start": 269.565,
+      "end": 284.514
+    },
+    {
+      "id": 20,
+      "english": "He was · conscious of someone watching him.",
+      "russian": "Он · осознавал, что кто-то за ним наблюдает.",
+      "start": 284.514,
+      "end": 299.515
+    },
+    {
+      "id": 21,
+      "english": "He · dragged the heavy box up the stairs.",
+      "russian": "Он · тащил тяжёлый ящик вверх по лестнице.",
+      "start": 299.515,
+      "end": 314.901
+    },
+    {
+      "id": 22,
+      "english": "She visited her · former school.",
+      "russian": "Она посетила свою · бывшую школу.",
+      "start": 314.901,
+      "end": 329.486
+    },
+    {
+      "id": 23,
+      "english": "The · annual music festival starts tomorrow.",
+      "russian": "· Ежегодный музыкальный фестиваль начинается завтра.",
+      "start": 329.486,
+      "end": 345.368
+    },
+    {
+      "id": 24,
+      "english": "A butterfly · emerged from its cocoon.",
+      "russian": "Бабочка · появилась из кокона.",
+      "start": 345.368,
+      "end": 360.475
+    },
+    {
+      "id": 25,
+      "english": "He drank water to · recover after the run.",
+      "russian": "Он выпил воды, чтобы · восстановиться после пробежки.",
+      "start": 360.475,
+      "end": 375.965
+    },
+    {
+      "id": 26,
+      "english": "He is · willing to work late tonight.",
+      "russian": "Он · готов работать допоздна сегодня.",
+      "start": 375.965,
+      "end": 390.858
+    },
+    {
+      "id": 27,
+      "english": "She kept a · steady speed on the highway.",
+      "russian": "Она поддерживала · стабильную скорость на шоссе.",
+      "start": 390.858,
+      "end": 406.146
+    },
+    {
+      "id": 28,
+      "english": "She made me · swear to keep the secret.",
+      "russian": "Она заставила меня · поклясться хранить секрет.",
+      "start": 406.146,
+      "end": 421.196
+    },
+    {
+      "id": 29,
+      "english": "The butter · melted in the hot pan.",
+      "russian": "Масло · растопилось на горячей сковороде.",
+      "start": 421.196,
+      "end": 435.815
+    },
+    {
+      "id": 30,
+      "english": "The child · begged for one more cookie.",
+      "russian": "Ребёнок · умолял дать ещё одно печенье.",
+      "start": 435.815,
+      "end": 450.288
+    }
+  ]
+}
