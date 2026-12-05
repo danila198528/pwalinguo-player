@@ -475,5 +475,330 @@
     "total_duration": 452.5,
     "total_sentences": 30,
     "deck_url": "./decks/deck-97.json"
+  },
+{
+    "id": "deck-98",
+    "deck_name": "B1_3000_M 1",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M1.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 456.05,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-98.json"
+  },
+  {
+    "id": "deck-99",
+    "deck_name": "B1_3000_M 2",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M2.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 458.25,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-99.json"
+  },
+  {
+    "id": "deck-100",
+    "deck_name": "B1_3000_M 3",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M3.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 464.47,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-100.json"
+  },
+{
+    "id": "deck-101",
+    "deck_name": "B1_3000_M 4",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M4.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 463.63,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-101.json"
+  },
+  {
+    "id": "deck-102",
+    "deck_name": "B1_3000_M 5",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M5.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 466.37,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-102.json"
+  },
+  {
+    "id": "deck-103",
+    "deck_name": "B1_3000_M 6",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M6.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 471.89,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-103.json"
+  },
+  {
+    "id": "deck-104",
+    "deck_name": "B1_3000_M 7",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M7.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 467.47,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-104.json"
+  },
+{
+    "id": "deck-105",
+    "deck_name": "B1_3000_M 8",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M8.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 416.57,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-105.json"
+  },
+  {
+    "id": "deck-106",
+    "deck_name": "B1_3000_M 9",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M9.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 425.88,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-106.json"
+  },
+  {
+    "id": "deck-107",
+    "deck_name": "B1_3000_M 10",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M10.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 421.03,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-107.json"
+  },
+  {
+    "id": "deck-108",
+    "deck_name": "B1_3000_M 11",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M11.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 421.03,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-108.json"
+  },
+{
+    "id": "deck-109",
+    "deck_name": "B1_3000_M 12",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M12.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 448.37,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-109.json"
+  },
+  {
+    "id": "deck-110",
+    "deck_name": "B1_3000_M 13",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M13.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 458.83,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-110.json"
+  },
+  {
+    "id": "deck-111",
+    "deck_name": "B1_3000_M 14",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M14.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 450.67,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-111.json"
+  },
+  {
+    "id": "deck-112",
+    "deck_name": "B1_3000_M 15",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M15.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 452.45,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-112.json"
+  },
+{
+    "id": "deck-113",
+    "deck_name": "B1_3000_M 16",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M16.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 432.6,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-113.json"
+  },
+  {
+    "id": "deck-114",
+    "deck_name": "B1_3000_M 17",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M17.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 440.88,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-114.json"
+  },
+  {
+    "id": "deck-115",
+    "deck_name": "B1_3000_M 18",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M18.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 454.08,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-115.json"
+  },
+  {
+    "id": "deck-116",
+    "deck_name": "B1_3000_M 19",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B1_3000_M19.mp3",
+    "group": "B1_3000_M",
+    "total_duration": 466.75,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-116.json"
+  },
+{
+    "id": "deck-117",
+    "deck_name": "B2_3000_M 1",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M1.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 476.4,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-117.json"
+  },
+  {
+    "id": "deck-118",
+    "deck_name": "B2_3000_M 2",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M2.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 474.72,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-118.json"
+  },
+  {
+    "id": "deck-119",
+    "deck_name": "B2_3000_M 3",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M3.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 469.54,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-119.json"
+  },
+  {
+    "id": "deck-120",
+    "deck_name": "B2_3000_M 4",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M4.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 473.76,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-120.json"
+  },
+  {
+    "id": "deck-121",
+    "deck_name": "B2_3000_M 5",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M5.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 476.88,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-121.json"
+  },
+  {
+    "id": "deck-122",
+    "deck_name": "B2_3000_M 6",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M6.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 473.14,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-122.json"
+  },
+  {
+    "id": "deck-123",
+    "deck_name": "B2_3000_M 7",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M7.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 475.22,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-123.json"
+  },
+  {
+    "id": "deck-124",
+    "deck_name": "B2_3000_M 8",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M8.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 467.02,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-124.json"
+  },
+  {
+    "id": "deck-125",
+    "deck_name": "B2_3000_M 9",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M9.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 433.27,
+    "total_sentences": 29,
+    "deck_url": "./decks/deck-125.json"
+  },
+{
+    "id": "deck-126",
+    "deck_name": "B2_3000_M 10",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M10.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 450.29,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-126.json"
+  },
+  {
+    "id": "deck-127",
+    "deck_name": "B2_3000_M 11",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M11.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 457.97,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-127.json"
+  },
+  {
+    "id": "deck-128",
+    "deck_name": "B2_3000_M 12",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M12.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 468.58,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-128.json"
+  },
+  {
+    "id": "deck-129",
+    "deck_name": "B2_3000_M 13",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M13.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 464.64,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-129.json"
+  },
+  {
+    "id": "deck-131",
+    "deck_name": "B2_3000_M 15",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M15.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 473.14,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-131.json"
+  },
+  {
+    "id": "deck-132",
+    "deck_name": "B2_3000_M 16",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M16.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 471.46,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-132.json"
+  },
+  {
+    "id": "deck-133",
+    "deck_name": "B2_3000_M 17",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M17.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 462.19,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-133.json"
+  },
+ {
+    "id": "deck-130",
+    "deck_name": "B2_3000_M 14",
+    "audio_url": "https://pub-4a08ca19d0134faf8f92c38fab357861.r2.dev/B2_3000_M14.mp3",
+    "group": "B2_3000_M",
+    "total_duration": 462.91,
+    "total_sentences": 30,
+    "deck_url": "./decks/deck-130.json"
   }
 ]
+
